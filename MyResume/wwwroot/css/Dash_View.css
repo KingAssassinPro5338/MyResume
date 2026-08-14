@@ -62,7 +62,8 @@ body {
 
 .iconer {
     color: #67d8ff;
-    font-size: 30px;
+    font-size: 60px;
+    margin:0 0 40px 0;
 }
 
 .btns, .btn_select {
@@ -100,11 +101,10 @@ body {
 
 .Dash-div {
     flex: 1;
-    display: grid;
-    grid-template-columns: minmax(360px, 430px) minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
     gap: 24px;
 }
-
 .form-panel-div, .preview-panel-div {
     background-color: white;
     border: 1px solid #dce4f2;
@@ -114,11 +114,15 @@ body {
 }
 
 .form-panel-div {
+    order: 2;
+    width: 100%;
     padding: 24px;
     overflow-y: auto;
 }
 
 .preview-panel-div {
+    order: 1;
+    width: 100%;
     padding: 28px;
     display: flex;
     flex-direction: column;
@@ -174,20 +178,30 @@ body {
     margin-bottom: 16px;
 }
 
-.card-icon, .contact-icon {
+.card-icon {
+    margin:5px 0 0 0;
     width: 48px;
     height: 48px;
     min-width: 48px;
     border-radius: 16px;
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #eaf3ff;
     color: #2f80ed;
-    font-size: 22px;
+    font-size: 27px;
     line-height: 1;
+    box-sizing: border-box;
 }
-
+.contact-icon {
+    margin:5px 0 0 0;
+    color: #2f80ed;
+    font-size: 24px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 .txt-card-title {
     font-size: 19px;
     font-weight: bold;
@@ -227,7 +241,10 @@ body {
     position: absolute;
     overflow: hidden;
 }
-
+.header-skills{
+ color :black;
+ font-family:Dirooz;
+}
 .upload-btn {
     width: 100%;
     border: 1px dashed #2f80ed;
@@ -356,7 +373,6 @@ body {
     grid-template-columns: repeat(3, 1fr);
     gap: 14px;
 }
-
 .icon-container-div {
     display: flex;
     flex-direction: row;
@@ -367,7 +383,6 @@ body {
     background-color: #fbfcff;
     padding: 14px;
 }
-
 .txt-info {
     color: #34405a;
     font-family: Arial;
