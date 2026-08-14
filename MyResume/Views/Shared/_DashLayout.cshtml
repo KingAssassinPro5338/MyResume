@@ -1,0 +1,47 @@
+@{
+    var activeDashPage = ViewData["ActiveDashPage"] as string ?? "BaseInfo";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@(ViewData["Title"] ?? "DashBoard")</title>
+    <link href="~/css/dash_view.css" rel="stylesheet" />
+    <link href="~/fontaws/css/all.css" rel="stylesheet" />
+    <link href="~/fontaws/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="Main-div">
+        <aside class="Side-div">
+            <div class="site-info">
+                <i class="fa-solid fa-c iconer"></i>
+                <div>
+                    <p class="txt-head">Protofloy Builder</p>
+                    <p class="txt-small">Build and preview your portfolio</p>
+                </div>
+            </div>
+
+            <button class="@(activeDashPage == "BaseInfo" ? "btn_select" : "btns")" type="button" onclick="location.href='@Url.Action("Index", "DashBoard")'">
+                <i class="fa-solid fa-user"></i>
+                Base Info
+            </button>
+            <button class="@(activeDashPage == "Skills" ? "btn_select" : "btns")" type="button" onclick="location.href='@Url.Action("Skills", "DashBoard")'">
+                <i class="fa-solid fa-bolt"></i>
+                Skills
+            </button>
+            <button class="@(activeDashPage == "Projects" ? "btn_select" : "btns")" type="button" onclick="location.href='@Url.Action("Projects", "DashBoard")'">
+                <i class="fa-solid fa-folder-open"></i>
+                Projects
+            </button>
+            <button class="@(activeDashPage == "AboutMe" ? "btn_select" : "btns")" type="button" onclick="location.href='@Url.Action("AboutMe", "DashBoard")'">
+                <i class="fa-solid fa-circle-info"></i>
+                About Me
+            </button>
+        </aside>
+
+        <main class="Dash-div">
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>
