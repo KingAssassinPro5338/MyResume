@@ -1,0 +1,747 @@
+﻿html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+.main-div {
+    display: flex;
+    flex-direction: row;
+    
+}
+.right-div{
+    background-color:whitesmoke;
+    flex:1;
+}
+.left-div {
+    background-color: #000947;
+    width: 23%;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.picture-div {
+    margin-top: 20%;
+    width: 250px;
+    height: 250px;
+}
+
+.pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius:130px;
+}
+.name-txt{
+    margin:0;
+    margin-top:20px;
+    color:white;
+    font-size:35px;
+}
+.career-txt {
+    margin: 0;
+    color: dodgerblue;
+    font-size: 25px;
+    font-family:Dirooz;
+    margin-bottom:20px;
+}
+.btn-menu{
+    cursor:pointer;
+    margin-top:20px;
+    margin-bottom:10px;
+    color:white;
+    font-size:25px;
+    font-family:cursive;
+    transition:0.3s;
+}
+    .btn-menu:hover {
+        scale: 1.2;
+        color: orange;
+        margin: 20px 0 20px 0;
+        border-top: 2px solid yellow;
+        border-bottom: 2px solid yellow;
+        border-radius: 15px;
+        padding: 10px;
+    }
+
+.top-tools{
+    display:flex;
+    flex-direction:row;
+    justify-content:right;
+    height:73px;
+}
+.tool {
+    cursor: pointer;
+    color: black;
+    font-family: cursive;
+    margin: 20px 20px 20px 0;
+    font-size: 21px;
+    transition: 0.4s;
+}
+    .tool:hover {
+        color: deepskyblue;
+        margin: 20px 25px;
+        border-bottom: 2px solid black;
+        scale: 1.3;
+    }
+.show-div {
+    border-bottom: 2px solid #CBD4D4;
+    margin:0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.img-center{
+    height auto;
+    width:500px;    
+}
+.show-div-left-side{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.medium-center-txt {
+    font-size: 28px;
+    font-family: Arial;
+    margin: 0 0 0 20px;
+}
+.large-bold-center-txt {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: cursive;
+    margin: 0 0 0 20px;
+}
+.transy-gray-small-description-txt {
+    font-size:19px;
+    color: dimgray;
+    font-family: cursive;
+    margin: 20px 0 0 20px;
+}
+.btn-viewProjects {
+    font-size:17px;
+    cursor:pointer;
+    background-color:dodgerblue;
+    color:white;
+    margin: 10px 10px;
+    padding: 10px;
+    border-radius:5px; 
+    transition:0.2s;
+}
+    .btn-viewProjects:hover{
+        scale:1.12;
+    }
+    .btn-viewProjects:active {
+        scale:1.2;
+        background-color:deepskyblue;
+    }
+    .container-btns-div {
+        display: flex;
+        flex-direction: row;
+    }
+.career-txt-center {
+    font-size: 28px;
+    color: dodgerblue;
+    font-family: cursive;
+    margin: 10px 0 0 20px;
+}
+.detail-skills-div {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 2px solid #CBD4D4;
+    padding: 5px;
+    margin: 0 10px;
+}
+.detail-left-div{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    width:30%;
+    margin: 0 10px 0 30px;
+}
+.detail-center-div{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+}
+.detail-right-div {
+    margin: 0 10px;
+   
+    border-left: 2px solid #CBD4D4;
+}
+.txt-header-meduim{
+
+    font-size:23px;
+    font-weight:bold;
+    font-family:Arial;
+    margin:0;
+}
+.my-infos{
+    font-size:19px;
+    margin: 7px 0;
+    font-family:cursive;
+}
+.description-txt{
+    font-size:18px;
+    color:gray;
+    font-family:Arial;
+}
+.txt-skills{
+    font-weight:bold;
+    font-size:20px;
+    font-family:Arial;
+    margin:10px;
+}
+.row-skills{
+    margin:13px 10px;
+    font-size:20px;
+    display:flex;
+    flex-direction:row;
+}
+.skill {
+    text-align:center;
+    cursor:pointer;
+    font-family:cursive;
+    font-size:17px;
+    padding: 5px;
+    margin: 0 5px;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgba(255, 0, 0, 0.4);
+    transition:0.3s;
+}
+.skill:hover{
+    scale:1.2;
+    padding:0 10px;
+}
+
+.Projects-div{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.project-div-Header-div{
+    display:flex;
+    flex-direction:row;
+}
+.txt-projects {
+    text-align: left;
+    font-family:Arial;
+    font-weight:bold;
+    font-size:25px;
+    margin:15px 0 0 2px;
+}
+.txt-ViewAll {
+    cursor:pointer;
+    font-family: Arial;
+    font-size: 15px;
+    text-align: right;
+    margin: 25px 0 0 105vh;
+    color:dodgerblue;
+    transition:0.2s;
+}
+.txt-ViewAll:hover{
+    scale:1.2;
+}
+.exact-projects-div{
+    display:flex;
+    flex-direction:row;
+
+}
+.Project-div {
+    margin: 20px 0 0 40px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 350px;
+    border: 2px solid #CBD4D4;
+    border-radius: 10px;
+    transition:0.3s;
+}
+.Project-div:hover{
+    scale:1.1;
+}
+.pic-of-Project {
+    width: 300px;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.txt-project-header{
+    margin:20px 0 0 20px;
+    font-weight:bold;
+    font-family:Arial;
+}
+.txt-project-description {
+    margin: 30px 16px 0 16px;
+    font-family: Arial;
+    font-size: 15px;
+}
+.btn-go-detail {
+    background: none;
+    border: 0px solid black;
+    color: dodgerblue;
+    margin: 30px 0 0 0;
+    width: 140px;
+    cursor:pointer;
+    transition: 0.25s;
+}
+.btn-go-detail:hover{
+    scale:1.3;
+}
+.Contact-div{
+    display:flex;
+    flex-direction:row;
+    border-top:2px solid gray;
+    margin:30px 0 0 0;
+}
+.txt-contact-header {
+    margin: 6px 0 20px 20px;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 25px;
+}
+.item-of-contacts {
+    margin: 18px 0 0 0;
+    font-family:fantasy;
+}
+.iconer{
+    color:dodgerblue;
+    font-size:25px;
+    margin : 15px 0 0 30px;
+}
+.projects-txt-withIcon{
+    display:flex;
+    flex-direction:row;
+}
+.top-header-div{
+    display:flex;
+    flex-direction:row;
+}
+.icon-top{
+    color :dodgerblue;
+    margin: 20px 0 0 20px;
+    font-size:25px;
+}
+.manage-icon{
+    display:flex;
+    flex-direction:row;
+}
+
+
+
+/*////////////////*/
+@media (max-width: 800px) { /* ========================= GLOBAL ========================= */
+
+    html, body {
+        width: 100%;
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+    .main-div {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    /* ========================= LEFT DIV = MOBILE HEADER ========================= */
+
+    .left-div {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .picture-div {
+        width: 120px;
+        height: 120px;
+        margin: 0 0 15px 0;
+    }
+
+    .pic {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+    .name-txt {
+        margin: 0;
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .career-txt {
+        margin: 5px 0 15px 0;
+        font-size: 19px;
+        text-align: center;
+    }
+    /* MOBILE MENU */
+
+    .btn-menu {
+        display: none !important;
+    }
+    /* Make menu horizontal */
+
+    .left-div {
+        flex-wrap: wrap;
+    }
+
+        .left-div .btn-menu {
+            display: inline-block;
+        }
+    /* ========================= RIGHT SIDE ========================= */
+
+    .right-div {
+        width: 100%;
+        min-width: 0;
+        flex: none;
+        box-sizing: border-box;
+    }
+    /* ========================= TOP NAVIGATION ========================= */
+
+    .top-tools {
+        width: 100%;
+        height: auto;
+        padding: 12px 10px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .tool {
+        margin: 5px 10px;
+        font-size: 16px;
+    }
+
+        .tool:hover {
+            margin: 5px 10px;
+            scale: 1.05;
+        }
+    /* ========================= HERO ========================= */
+
+    .show-div {
+        width: 100%;
+        margin: 0;
+        padding: 35px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .show-div-left-side {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .img-center {
+        order: -1;
+        width: 75%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 0 25px 0;
+    }
+
+    .medium-center-txt {
+        margin: 0;
+        font-size: 22px;
+    }
+
+    .large-bold-center-txt {
+        margin: 5px 0;
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .career-txt-center {
+        margin: 8px 0;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .transy-gray-small-description-txt {
+        max-width: 550px;
+        margin: 15px auto;
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: center;
+    }
+    /* BUTTONS */
+
+    .container-btns-div {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn-viewProjects {
+        width: 85%;
+        max-width: 280px;
+        margin: 6px 0;
+        padding: 11px;
+        border-radius: 20px;
+    }
+    /* ========================= ABOUT + INFO + SKILLS ========================= */
+
+    .detail-skills-div {
+        width: 100%;
+        margin: 0;
+        padding: 30px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+    /* ABOUT */
+
+    .detail-left-div {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .txt-header-meduim {
+        margin: 0 0 10px 0;
+        font-size: 22px;
+    }
+
+    .description-txt {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+    /* INFO */
+
+    .detail-center-div {
+        width: 100%;
+        margin: 25px 0;
+        padding-top: 20px;
+        border-top: 2px solid #CBD4D4;
+    }
+
+    .my-infos {
+        margin: 9px 0;
+        font-size: 16px;
+        word-break: break-word;
+    }
+    /* SKILLS */
+
+    .detail-right-div {
+        width: 100%;
+        margin: 0;
+        padding-top: 20px;
+        border-left: none;
+        border-top: 2px solid #CBD4D4;
+        box-sizing: border-box;
+    }
+
+    .txt-skills {
+        margin: 0 0 15px 0;
+        font-size: 21px;
+    }
+
+    .row-skills {
+        width: 100%;
+        margin: 8px 0;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .skill {
+        margin: 0;
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+        .skill:hover {
+            scale: 1.05;
+            padding: 6px 10px;
+        }
+    /* ========================= PROJECTS ========================= */
+
+    .Projects-div {
+        width: 100%;
+        margin: 0;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .project-div-Header-div {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .projects-txt-withIcon {
+        display: flex;
+        align-items: center;
+    }
+
+    .iconer {
+        margin: 0 8px 0 0;
+        font-size: 20px;
+    }
+
+    .txt-projects {
+        margin: 0;
+        font-size: 22px;
+    }
+
+    .txt-ViewAll {
+        margin: 0;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+    /* PROJECT LIST */
+
+    .exact-projects-div {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Project-div {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        min-height: 0;
+        margin: 20px 0 0 0;
+        box-sizing: border-box;
+    }
+
+        .Project-div:hover {
+            scale: 1.02;
+        }
+
+    .pic-of-Project {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .txt-project-header {
+        margin: 18px 15px 0 15px;
+        font-size: 16px;
+    }
+
+    .txt-project-description {
+        margin: 15px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .btn-go-detail {
+        margin: 10px 0 20px 15px;
+    }
+    /* ========================= CONTACT ========================= */
+
+    .Contact-div {
+        width: 100%;
+        margin: 0;
+        padding: 25px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .txt-contact-header {
+        margin: 0 0 15px 0;
+        font-size: 23px;
+    }
+
+    .item-of-contacts {
+        margin: 7px 0;
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+}
+/* ========================================================= VERY SMALL PHONES ========================================================= */
+
+@media (max-width: 400px) {
+    .left-div {
+        padding: 25px 10px;
+    }
+   
+    .picture-div {
+        width: 100px;
+        height: 100px;
+    }
+
+    .name-txt {
+        font-size: 25px;
+    }
+
+    .career-txt {
+        font-size: 17px;
+    }
+
+    .btn-menu {
+        font-size: 15px;
+        padding: 6px 9px;
+        margin: 3px;
+    }
+
+    .tool {
+        font-size: 15px;
+        margin: 4px 7px;
+    }
+
+    .show-div {
+        padding: 30px 15px;
+    }
+
+    .img-center {
+        width: 85%;
+    }
+
+    .large-bold-center-txt {
+        font-size: 28px;
+    }
+
+    .career-txt-center {
+        font-size: 18px;
+    }
+
+    .transy-gray-small-description-txt {
+        font-size: 14px;
+    }
+
+    .txt-projects {
+        font-size: 20px;
+    }
+
+    .txt-ViewAll {
+        font-size: 11px;
+    }
+
+    .Project-div {
+        max-width: 100%;
+    }
+}

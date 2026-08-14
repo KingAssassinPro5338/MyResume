@@ -1,0 +1,132 @@
+﻿body {
+    margin: 0;
+    padding: 0; 
+    background-color:lightgray;
+}
+.Main-div{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    width:100%;
+    height:100%;    
+}
+.Dash-div {
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 2px solid rgba(158,158,158,0.6);
+    display: flex;
+    flex-direction:column;
+    width: 75%;
+    height: 700px;
+    background-color: whitesmoke;
+}
+.Side-div {
+    background-color: #CFF5FF;
+    border-radius: 15px;
+    margin: 10px 0 0 30px;
+    border: 2px solid rgba(158,158,158,0.6);
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btns {
+    border: 0px;
+    border-radius:15px;
+    font-size: 20px;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #CFF5FF;
+    transition: 0.3s;
+}
+.btn_select {
+    border: 0px;
+    border-radius: 15px;
+    font-size: 20px;
+    width: 100%;
+    padding: 20px 0;
+    background-color: cornflowerblue;
+}
+.btns:hover{
+    scale:1.2;
+    width:90%;
+    margin:10px 0;
+    background-color:powderblue;
+}
+.btns:active {
+    background-color: cornflowerblue;
+}
+
+
+.site-info {
+    display: flex;
+    flex-direction: row;
+    border-bottom: 2px solid rgba(84, 84, 84,0.5);
+    margin-bottom:20px;
+}
+.txt-head{
+    font-family:cursive;
+    font-size:25px;
+    font-weight:bold;
+}
+.iconer{
+    color:dodgerblue; 
+    font-size:30px;
+    margin-top:28px;
+}
+
+.common-info-div{
+    width:96%;
+    height:300px;
+    border:2px solid black;
+    border-radius:20px;
+    margin:20px;
+    display:flex;
+    flex-direction:row;
+    align-items:center  ;
+}
+.image {
+    width:250px;
+    margin:0 15px 0 40px;
+    border-radius:20px;
+}
+.txt-container{
+    width:50%;
+    margin: 0 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.txt-head2{
+    font-family:Arial;
+    font-size:25px;
+    font-weight:bold;
+    margin:5px 0;
+}
+.txt-carrer{
+    color:mediumpurple;
+    font-family:cursive;
+    font-size:20px;
+    margin: 5px 0;
+}
+.txt-description {
+    color: cornflowerblue;
+    font-family: cursive;
+    font-size: 17px;
+    margin:5px 0;
+    width:100%;
+}
+.contact-container-div{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.icon-container-div{
+    display:flex;
+    flex-direction:row;
+}
+.txt-info{
+    font-family:Algerian;
+    font-size:18px;
+  margin: 5px 0;
+}
