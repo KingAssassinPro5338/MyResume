@@ -62,8 +62,13 @@
                     <label class="input-label" for="careerTitle">Career Title</label>
                     <input class="input-box" id="careerTitle" type="text" placeholder="Back-end Engineer" />
 
-                    <label class="input-label" for="profileImage">Profile Image URL</label>
-                    <input class="input-box" id="profileImage" type="text" placeholder="/Images/MyPic.png" />
+                    <label class="input-label" for="profileImage">Profile Image</label>
+                    <label class="upload-btn" for="profileImage">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        Upload Image
+                    </label>
+                    <input class="file-input" id="profileImage" type="file" accept="image/*" />
+                    <p class="txt-upload-help">Choose an image from your phone or computer.</p>
 
                     <label class="input-label" for="shortBio">Short Bio</label>
                     <textarea class="input-box text-area" id="shortBio" placeholder="Write a short introduction for your portfolio."></textarea>
